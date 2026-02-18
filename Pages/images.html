@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title><U>Sky Bite</U></title>
+  <style>
+    body {
+      background-color: #fffbea;
+      font-family: Arial, sans-serif;
+      margin: 30px;
+      transition: background-color 0.5s;
+    }
+
+    h1 {
+      text-align: center;
+      border-bottom: 2px solid #000;
+      padding-bottom: 10px;
+      font-size: 32px;
+    }
+
+    .section-title {
+      font-size: 22px;
+      color: darkgreen;
+      margin-top: 40px;
+      text-align: center;
+    }
+
+    .image {
+      display: block;
+      margin: 20px auto;
+      border: 3px solid #ccc;
+      border-radius: 10px;
+    }
+
+    .small { width: 150px; }
+    .medium { width: 250px; }
+    .large { width: 350px; }
+
+    .links {
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    .links a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: darkblue;
+      font-weight: bold;
+    }
+
+    .links a:hover {
+      color: red;
+    }
+
+    p {
+      text-align: center;
+      font-size: 18px;
+    }
+
+    #colorBtn {
+      display: block;
+      margin: 40px auto;
+      padding: 10px 20px;
+      background-color: darkblue;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    #colorBtn:hover {
+      background-color: darkred;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1 id="top">Sky Bite </h1>
+
+  <h2 class="section-title">أطباق مميزة</h2>
+  <img src="C:\Users\tsadmin\Downloads\CV_ARWA\Myprojects\images\طبق كبير.jpg" alt="طبق كبير" class="image large">
+
+  <p>نقدم أشهى وأكبر الأطباق لعشاق النكهات القوية والمميزة.</p>
+
+  <h2 id="middle" class="section-title">أطباق متوسطة الحجم</h2>
+  <img src="C:\Users\tsadmin\Downloads\CV_ARWA\Myprojects\images\طبق متوسط.jpg" alt="طبق متوسط" class="image medium">
+
+  <p>تناسب الأطباق المتوسطة الجميع في وجبات الغداء والعشاء.</p>
+
+  <h2 id="bottom" class="section-title">أطباق خفيفة</h2>
+  <img src="C:\Users\tsadmin\Downloads\CV_ARWA\Myprojects\images\طبق صغير.jpg" alt="طبق صغير" class="image small">
+
+  <p>خيار مثالي للوجبات الخفيفة أو المقبلات.</p>
+
+  <div class="links">
+    <a href="#middle">⬇️ اذهب إلى الأطباق المتوسطة</a>
+    <a href="https://www.instagram.com" target="_blank">📷 تابعنا على إنستقرام</a>
+    <a href="index.html">🔙 الصفحة الرئيسية</a>
+  </div>
+
+  <!-- زر تغيير الخلفية -->
+  <button id="colorBtn">غيّر لون الخلفية</button>
+
+  <!-- JavaScript -->
+  <script>
+    const colors = ['#fffbea', '#f0f8ff', '#e6ffe6', '#ffe6f0', '#e0f7fa', '#f9fbe7'];
+    const btn = document.getElementById('colorBtn');
+
+    btn.addEventListener('click', () => {
+      const randomColor = colors[Math.floor(Math.random() * colors.length)];
+      document.body.style.backgroundColor = randomColor;
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>tables page</title>
+  <script type="text/javascript">
+    function showMenu() {
+      alert("Welcom To Sky Bite Menu");
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #fffbea;
+      font-style:Tahoma;
+      font-family: Arial, sans-serif;
+      direction: rtl;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 36px;
+      font-style: italic;
+      color: darkgreen;
+    }
+
+    caption {
+      text-align: center;
+      color:darkgreen;
+      font-size: 25px;
+      font-style:italic ;
+      font-weight: bold;
+      
+    }
+
+    a {
+      display: block;
+      margin-top: 40px;
+      font-size: 18px;
+      color: black;
+      text-align: center;
+      text-decoration: none;
+      text-decoration:underline ;
+    }
+
+    
+    table {
+      border-collapse: collapse;
+      margin-bottom: 50px;
+      width: 80%;}
+
+    th, td {
+      padding: 12px;
+       font-family: Tahoma;
+    }
+
+    .main-table {
+      margin: 30px auto;
+     font-family: Tahoma;
+      background-color: #fdf7e4;
+      border: 1px solid #ccc;
+      text-align: center;
+    }
+
+    .main-table th, .main-table td {
+      border: 1px solid #ccc;
+       font-family: Tahoma;
+    }
+
+    .main-table th {
+      background-color: darkgreen;
+       font-family: Tahoma;
+      color: white;
+    }
+
+    .dessert-table {
+      margin: 30px auto;
+       font-family: Tahoma;
+      background-color: #fffbea;
+      text-align: right;
+    }
+
+    .dessert-table th {
+      background-color: darkgreen;
+       font-family: Tahoma;
+      color: white;
+      border: 1px dashed #aaa;
+    }
+
+    .dessert-table td {
+      background-color: transparent;
+       font-family: Tahoma;
+      border: 1px dashed #aaa;
+    }
+  </style>
+</head>
+
+<body>
+
+  <input type="button" onclick="showMenu()" value="Click here " />
+
+  <h1><i>قائمة الطعام</i></h1>
+
+  <table class="main-table" border="2">
+    <tr>
+      <th colspan="3">الوجبات الرئيسية</th>
+    </tr>
+    <tr>
+      <th>الصنف</th>
+      <th>الوصف</th>
+      <th>السعر</th>
+    </tr>
+    <tr>
+      <td rowspan="2">مشاوي مشكلة</td>
+      <td>لحم مشوي</td>
+      <td>40 ريال</td>
+    </tr>
+    <tr>
+      <td>دجاج مشوي</td>
+      <td>35 ريال</td>
+    </tr>
+    <tr>
+      <td colspan="2">بيتزا</td>
+      <td>30 ريال</td>
+    </tr>
+    <tr>
+      <td colspan="2">برقر</td>
+      <td>25 ريال</td>
+    </tr>
+  </table>
+
+  <table class="dessert-table" border="1">
+    <caption>قائمة الحلويات</caption>
+    <tr>
+      <th>الصنف</th>
+      <th>السعر</th>
+    </tr>
+    <tr>
+      <td>كنافة</td>
+      <td>15 ريال</td>
+    </tr>
+    <tr>
+      <td>مهلبية</td>
+      <td>10 ريال</td>
+    </tr>
+    <tr>
+      <td>كريم كراميل</td>
+      <td>10 ريال</td>
+    </tr>
+    <tr>
+      <td>أيسكريم</td>
+      <td>15 ريال</td>
+    </tr>
+  </table>
+
+  <a href="index.html">العودة إلى الصفحة الرئيسية</a>
+
+</body>
+</html>

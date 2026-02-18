@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title> Sky Bite  </title>
+  <link rel="stylesheet" href="media.css">
+  <script>
+    function showWelcomeMessage() {
+      alert("شكرًا لزيارتك! نتمنى أن لا تكون هذه زيارتك الأخيرة 😉");
+    }
+  </script>
+</head>
+
+<body>
+
+  <div class="layout-container">
+
+    <header>
+      <h1 class="main-title"> Sky Bite</h1>
+    </header>
+
+    <nav>
+      <button onclick="showWelcomeMessage()">اضغط هنا للترحيب</button>
+    </nav>
+
+    <main>
+
+      <div class="welcome-text">
+        <p>
+         Sky Bite – أفضل تجربة مأكولات في الرياض. نقدم أشهى الأطباق الإيطالية والعالمية مع خدمة سريعة وجودة مضمونة.
+        </p>
+      </div>
+
+      <hr class="section-divider">
+
+      <h2 class="section-title">  اعلان المطعم</h2>
+      <div class="media-container">
+        <video src="C:\Users\tsadmin\Downloads\CV_ARWA\Myprojects\images\فيديو اعلاني.mp4" controls></video>
+      </div>
+
+      <h2 class="section-title">  </h2>
+      <div class="media-container">
+        <audio src="C:\Users\tsadmin\Downloads\CV_ARWA\Myprojects\images\صوت اعلاني.m4a" controls></audio>
+      </div>
+
+      <h2 class="section-title"></h2>
+      <div class="iframe-container">
+        <div class="iframe-links">
+          <a href="images.html" target="frame1"> </a> 
+          <a href="tables.html" target="frame1"></a>
+        </div>
+        <iframe name="frame1" src="images.html" width="700" height="400"></iframe>
+      </div>
+
+      <h2 class="section-title"></h2>
+      <div class="iframe-container">
+        <div class="iframe-links">
+          <a href="index.html" target="frame2">
+          <a href="forms.html" target="frame2">
+        </div>
+        <iframe name="frame2" src="index.html" width="700" height="400"></iframe>
+      </div>
+
+      <div class="rating-section">
+        <h3>قيّم تجربتك معنا:</h3>
+        <div class="stars" id="starRating">اضغط للتقييم</div>
+      </div>
+
+    </main>
+
+    <footer>
+      <button onclick="scrollToTop()" id="scrollTopBtn" title="العودة للأعلى">↑</button>
+      <p class="back-link">
+        <a href="index.html">🔙 العودة إلى الصفحة الرئيسية</a>
+      </p>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
